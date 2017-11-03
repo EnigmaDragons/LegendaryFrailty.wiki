@@ -1,4 +1,5 @@
 New bugs should be opened as GitHub Issues with the `Bug` label. 
+
 https://github.com/EnigmaDragons/LegendaryFrailty/issues
 
 ***
