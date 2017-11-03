@@ -17,19 +17,24 @@ https://github.com/EnigmaDragons/LegendaryFrailty/issues
 ### Types of Bugs
 
 * A game crash exception
+
 Include a picture of the in-game error message, or a Javascript console stack trace.
 
 * Terrain Collisions
+
 Include a picture with highlighted problem areas. 
 Multiple terrain bugs on the same map of a similar type count as just a single bug. 
 
 * Puzzle Glitch
+
 Include a clear description of the action you are able to take that shouldn't be possible.
 
 * Typographical/Grammatical errors in a Message Screen
+
 Include a screenshot of the error(s). Multiple dialogue errors in the same conversation or segment of a map (with interactables) count as a single bug. 
 
 * Ability not functioning correctly
+
 Include a description of the ability and the way it is not functioning as intended.
 
 
