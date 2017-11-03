@@ -6,6 +6,7 @@ https://github.com/EnigmaDragons/LegendaryFrailty/issues
 
 ### General Reporting Policy
 - Title should be simple and descriptive
+- Title should begin with the version of the game in which the bug was identified
 - Include a basic description with some context and any relevant details
 - For location-based bugs or visual glitches, attach one or more screenshots
 - For functional bugs, a simple description of the context and problem should be included
